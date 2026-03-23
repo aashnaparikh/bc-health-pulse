@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data — raw CSVs are large; keep processed & DB out of git too
+data/raw/*.csv
+data/processed/*.csv
+data/health_analytics.db
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
