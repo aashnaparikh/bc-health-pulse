@@ -46,6 +46,14 @@ Open the notebooks in order: `01_eda → 02_regression → 03_kpi_report`
 
 ---
 
+## Dashboard
+
+[View live on Tableau Public](https://public.tableau.com/app/profile/aashna.parikh/viz/BCHealthAuthorityAnalytics/Dashboard1)
+
+Includes: staffing trend by health authority (2015–2023), average staffing ratio by HA, and cost per patient-day KPI table.
+
+---
+
 ## Key finding
 
 Northern Health is the only health authority in BC with a declining nursing FTE ratio — down ~23% since 2015 — while its cost per patient-day continues to rise faster than the provincial average.
